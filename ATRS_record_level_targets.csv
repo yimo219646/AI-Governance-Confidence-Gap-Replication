@@ -1,0 +1,13 @@
+﻿Record,Domain,Score / 7,Coding note
+"CMS predictive compliance (Department for Work and Pensions, 2025a)",Social protection,6,Named owner; caseworker review; fairness/impact and monitoring; operational feedback; no explicit affected-person challenge route.
+"ESA medical matching (Department for Work and Pensions, 2025b)",Social protection,5,Named owner and agent validation; monitoring and staff-facing use; no explicit citizen contestability in record.
+"Bristol NEET model (Bristol City Council, 2025)",Social protection,6,"Professional judgement, data-removal request, review and school feedback; no explicit published equality test coded."
+"Advanced Learner Loan Assessment Rules (Student Loans Company, 2025a)",Education,5,Automated routine decisions with exception handling; DPIA and testing; no explicit appeal route in record.
+"Postgraduate Assessment Rules (Student Loans Company, 2025b)",Education,4,Automated routine decisions with exception handling and DPIA; limited engagement and contestability disclosure.
+"Apprenticeship Withdrawal Rate AI (Department for Education, 2025)",Education,5,Pre-deployment model with protected-group diagnostics and performance metrics; no citizen challenge route.
+"CQC Risk Categorisation (Care Quality Commission, 2026)",Health,5,Inspectors can override; outcome monitoring and staff feedback; score is not shared externally and appeals marked N/A.
+"NHS exemption check (NHS Business Services Authority, 2025)",Health,5,Automated checks followed by evidence process for patients; DPIA and testing; limited fairness disclosure.
+"Organ Offering Scheme Algorithms (NHS Blood and Transplant, 2025)",Health,6,"Clinician final decision, patient participation, equality review, recurring monitoring and multiple DPIAs."
+"Violence in Prisons Estimator (His Majesty's Prison and Probation Service, 2025)",Public order and safety,5,Human decision always involved; protected-characteristic discussion and validation; limited citizen engagement/contestability.
+"MOT Risk Rating (Driver and Vehicle Standards Agency, 2025)",Public order and safety,3,"Named owner, examiner use and feedback; performance stated N/A and limited impact/fairness disclosure."
+"DARAT (Hampshire and Thames Valley Police, 2024)",Public order and safety,5,"Forecasting tool designed for officer risk assessment; governance and validation disclosed, but no explicit citizen challenge route in coded record."

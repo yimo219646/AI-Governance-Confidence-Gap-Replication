@@ -1,0 +1,10 @@
+﻿Section,Term,Estimate,HC3 SE,95% CI,p-value
+Interaction model,Procedural governance,0.398,0.026,"[0.346, 0.450]",0.000
+Interaction model,Digital confidence,-0.009,0.028,"[-0.063, 0.045]",0.738
+Interaction model,Procedural governance × Digital confidence,0.047,0.027,"[-0.006, 0.101]",0.083
+Simple slope,Procedural governance: Not very confident,0.350,0.047,"[0.259, 0.441]",0.000
+Simple slope,Procedural governance: Somewhat confident,0.398,0.026,"[0.346, 0.450]",0.000
+Simple slope,Procedural governance: Very confident,0.445,0.027,"[0.392, 0.498]",0.000
+Model statistic,N,"3,160",,,
+Model statistic,R²,0.426,,,
+Model statistic,Adjusted R²,0.421,,,

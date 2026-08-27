@@ -1,0 +1,231 @@
+{
+  "software": {
+    "python": "3.12.13",
+    "scikit_learn": "1.7.2",
+    "numpy": "2.5.2",
+    "pandas": "3.0.1"
+  },
+  "seed": 20260821,
+  "outcome": "Low regulatory confidence: Q27_7 strongly or somewhat disagree = 1; neutral or agree = 0",
+  "n_complete_cases": 3160,
+  "n_train": 2528,
+  "n_test": 632,
+  "weighted_low_confidence_prevalence_full": 0.44361461288795373,
+  "weighted_low_confidence_prevalence_test": 0.4477665166760627,
+  "features": [
+    "Age",
+    "Female",
+    "University-level education",
+    "AB socio-economic group",
+    "Non-white ethnicity",
+    "AI optimism",
+    "Digital confidence",
+    "AI awareness",
+    "Personal chatbot use",
+    "Trust in government",
+    "Trust in regulators",
+    "Trust in large technology companies",
+    "Procedural governance",
+    "Bias / unfair-outcomes risk",
+    "Unexplainable-decisions risk",
+    "Organisational-responsibility risk",
+    "Region"
+  ],
+  "model_selection": {
+    "folds": 5,
+    "metric": "survey-weighted ROC AUC",
+    "logistic_best_c": 0.01,
+    "logistic_best_cv_auc": 0.8251415797107342,
+    "random_forest_best_parameters": {
+      "max_depth": null,
+      "min_samples_leaf": 5,
+      "max_features": "sqrt"
+    },
+    "random_forest_best_cv_auc": 0.8265291897917738,
+    "random_forest_final_trees": 800
+  },
+  "held_out_test": {
+    "logistic": {
+      "roc_auc": 0.8073403060275538,
+      "average_precision": 0.7730311396967761,
+      "brier_score": 0.1775271158205749,
+      "accuracy_0_5": 0.7202945651154483,
+      "balanced_accuracy_0_5": 0.7133777990758514,
+      "sensitivity_0_5": 0.6471677207942554,
+      "specificity_0_5": 0.7795878773574475,
+      "ci_low": 0.7700982045905511,
+      "ci_high": 0.8408608565468645
+    },
+    "random_forest": {
+      "roc_auc": 0.8126131802827341,
+      "average_precision": 0.7748913096478746,
+      "brier_score": 0.1759697061371256,
+      "accuracy_0_5": 0.7295229504779392,
+      "balanced_accuracy_0_5": 0.724079613480562,
+      "sensitivity_0_5": 0.6719737931237303,
+      "specificity_0_5": 0.7761854338373937,
+      "ci_low": 0.7755312980561522,
+      "ci_high": 0.8468543586610906
+    },
+    "auc_difference_forest_minus_logistic": {
+      "estimate": 0.005272874255180304,
+      "ci_low": -0.0071544921928712426,
+      "ci_high": 0.017893146431019934
+    }
+  },
+  "permutation_importance": [
+    {
+      "feature": "Procedural_governance",
+      "display_name": "Procedural governance",
+      "mean_auc_decrease": 0.09134120707131421,
+      "sd": 0.012348904795853289
+    },
+    {
+      "feature": "AI_optimism",
+      "display_name": "AI optimism",
+      "mean_auc_decrease": 0.07077829751161555,
+      "sd": 0.010136530027967283
+    },
+    {
+      "feature": "Age_num",
+      "display_name": "Age",
+      "mean_auc_decrease": 0.014729279684668355,
+      "sd": 0.004699391270315204
+    },
+    {
+      "feature": "Chatbot_use",
+      "display_name": "Personal chatbot use",
+      "mean_auc_decrease": 0.008576301496951403,
+      "sd": 0.0037550144376069933
+    },
+    {
+      "feature": "Q1_8_num",
+      "display_name": "Trust in large technology companies",
+      "mean_auc_decrease": 0.003414237273579009,
+      "sd": 0.004336332311862034
+    },
+    {
+      "feature": "Q1_5_num",
+      "display_name": "Trust in government",
+      "mean_auc_decrease": 0.0017135605202820907,
+      "sd": 0.0018949472900848842
+    },
+    {
+      "feature": "Q1_11_num",
+      "display_name": "Trust in regulators",
+      "mean_auc_decrease": 0.0010089939320832057,
+      "sd": 0.0007938189268170611
+    },
+    {
+      "feature": "Risk_explainability",
+      "display_name": "Unexplainable-decisions risk",
+      "mean_auc_decrease": 0.0007095924183485222,
+      "sd": 0.0007196137594324639
+    },
+    {
+      "feature": "Risk_responsibility",
+      "display_name": "Organisational-responsibility risk",
+      "mean_auc_decrease": 0.0006715556502729851,
+      "sd": 0.0007024474922975371
+    },
+    {
+      "feature": "Risk_bias",
+      "display_name": "Bias / unfair-outcomes risk",
+      "mean_auc_decrease": 0.0005406687429233596,
+      "sd": 0.0005252748919002744
+    },
+    {
+      "feature": "Non_white",
+      "display_name": "Non-white ethnicity",
+      "mean_auc_decrease": 0.00011443419106397605,
+      "sd": 0.0019688002483935216
+    },
+    {
+      "feature": "AI_awareness",
+      "display_name": "AI awareness",
+      "mean_auc_decrease": 5.344713036984731e-05,
+      "sd": 0.0010421326208400704
+    },
+    {
+      "feature": "Female",
+      "display_name": "Female",
+      "mean_auc_decrease": -6.879717745332433e-05,
+      "sd": 0.0007679647387006535
+    },
+    {
+      "feature": "AB_SEG",
+      "display_name": "AB socio-economic group",
+      "mean_auc_decrease": -9.075649565890576e-05,
+      "sd": 0.000986766445493361
+    },
+    {
+      "feature": "University_education",
+      "display_name": "University-level education",
+      "mean_auc_decrease": -0.0004657745289038099,
+      "sd": 0.001362421346927853
+    },
+    {
+      "feature": "Digital_confidence",
+      "display_name": "Digital confidence",
+      "mean_auc_decrease": -0.0006019634601022395,
+      "sd": 0.0007528735593969356
+    },
+    {
+      "feature": "Regions",
+      "display_name": "Region",
+      "mean_auc_decrease": -0.0013365160068135448,
+      "sd": 0.0019084916133639733
+    }
+  ],
+  "random_forest_subgroup_diagnostics": [
+    {
+      "group": "Women",
+      "n": 340,
+      "weighted_prevalence_low_confidence": 0.4525013188515154,
+      "roc_auc": 0.785758350538546,
+      "sensitivity_0_5": 0.6743495489827886,
+      "specificity_0_5": 0.7429212985520409
+    },
+    {
+      "group": "Men",
+      "n": 292,
+      "weighted_prevalence_low_confidence": 0.44269936005304394,
+      "roc_auc": 0.8395959050928022,
+      "sensitivity_0_5": 0.6693749787869434,
+      "specificity_0_5": 0.8111583835717484
+    },
+    {
+      "group": "Non-white respondents",
+      "n": 133,
+      "weighted_prevalence_low_confidence": 0.34697124475553914,
+      "roc_auc": 0.8196768593365839,
+      "sensitivity_0_5": 0.5376943260546524,
+      "specificity_0_5": 0.8810348671922505
+    },
+    {
+      "group": "White respondents",
+      "n": 499,
+      "weighted_prevalence_low_confidence": 0.4653641169891385,
+      "roc_auc": 0.8109180021078729,
+      "sensitivity_0_5": 0.6894530710906355,
+      "specificity_0_5": 0.7538263719575071
+    },
+    {
+      "group": "University education",
+      "n": 268,
+      "weighted_prevalence_low_confidence": 0.43488248922430944,
+      "roc_auc": 0.7799551626719629,
+      "sensitivity_0_5": 0.6605235126635473,
+      "specificity_0_5": 0.74333407836019
+    },
+    {
+      "group": "No university education",
+      "n": 364,
+      "weighted_prevalence_low_confidence": 0.45650522335587207,
+      "roc_auc": 0.8351289314442047,
+      "sensitivity_0_5": 0.6793721932389943,
+      "specificity_0_5": 0.7993536290795186
+    }
+  ],
+  "interpretive_rule": "Predictive importance and subgroup performance are descriptive diagnostics. They are not causal effects and the model is not proposed for profiling or deployment."
+}
